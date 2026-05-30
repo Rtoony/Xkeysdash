@@ -1,0 +1,6 @@
+{
+  "name": "X-Keys Companion Dashboard",
+  "description": "Interactive companion visual guide and system control panel designed to sit alongside an X-keys XK-80 physical keyboard device grid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
